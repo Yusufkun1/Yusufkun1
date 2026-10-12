@@ -1,8 +1,9 @@
 - 👋 Hi, I’m @Yusufkun1
 - 👀 I’m interested in AI Development
-- 🌱 I’m currently learning deep learning
-- 💞️ I’m looking to collaborate on Graduate School of Computer Science at Nusa Mandiri University, Indonesia 
-- 📫 How to reach me poke at twitter @papamika or ig @yusufkun
+- 🌱 I’m currently learning Data Science
+- 💞️ I’m Forester too
+- 💞️ I’m Local Economic Development Consultant  
+- 📫 How to reach me poke at twitter @papamika or instagram @yusufkun
 
 <!---
 Yusufkun1/Yusufkun1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
